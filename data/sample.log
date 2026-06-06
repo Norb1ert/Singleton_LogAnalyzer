@@ -1,0 +1,41 @@
+2026-05-01 10:15:01 [INFO] Aplikacja zostala uruchomiona
+2026-05-01 10:16:22 [DEBUG] Sprawdzanie konfiguracji systemu
+2026-05-01 10:18:43 [WARN] Wykryto wolna odpowiedz serwera
+2026-05-01 10:21:10 [ERROR] Blad polaczenia z baza danych
+2026-05-01 10:23:55 [INFO] Ponowiono polaczenie
+2026-05-01 10:25:30 [WARN] Przekroczono zalecany czas odpowiedzi
+2026-05-01 10:29:11 [INFO] Analiza zakonczona
+2026-05-01 10:31:04 [DEBUG] Rozpoczecie monitorowania zasobow
+2026-05-01 10:33:27 [INFO] Uzytkownik admin zalogowal sie
+2026-05-01 10:35:11 [WARN] Wysokie zuzycie pamieci RAM
+2026-05-01 10:37:45 [DEBUG] Aktualizacja konfiguracji aplikacji
+2026-05-01 10:39:18 [INFO] Konfiguracja zostala zapisana
+2026-05-01 10:42:02 [ERROR] Nieudana autoryzacja uzytkownika
+2026-05-01 10:44:39 [INFO] Ponowna proba logowania
+2026-05-01 10:47:20 [DEBUG] Weryfikacja integralnosci plikow
+2026-05-01 10:49:55 [WARN] Opoznienie odpowiedzi API
+2026-05-01 10:52:13 [INFO] Polaczenie z API nawiazane
+2026-05-01 10:55:44 [DEBUG] Skanowanie aktywnych procesow
+2026-05-01 10:58:06 [INFO] Wykryto 87 aktywnych procesow
+2026-05-01 11:01:29 [WARN] Zwiekszone obciazenie procesora
+2026-05-01 11:04:52 [ERROR] Utrata polaczenia z usluga zewnetrzna
+2026-05-01 11:07:14 [INFO] Przywrocono polaczenie z usluga
+2026-05-01 11:09:40 [DEBUG] Czyszczenie plikow tymczasowych
+2026-05-01 11:12:05 [INFO] Usunieto 124 pliki tymczasowe
+2026-05-01 11:15:31 [WARN] Nieoptymalne wykorzystanie dysku
+2026-05-01 11:18:49 [DEBUG] Analiza wydajnosci bazy danych
+2026-05-01 11:21:12 [ERROR] Timeout podczas wykonywania zapytania SQL
+2026-05-01 11:23:57 [INFO] Zapytanie wykonane po ponowieniu
+2026-05-01 11:26:40 [DEBUG] Weryfikacja kopii zapasowej
+2026-05-01 11:29:16 [INFO] Kopia zapasowa poprawna
+2026-05-01 11:32:02 [WARN] Wykryto duza liczbe polaczen sieciowych
+2026-05-01 11:34:38 [DEBUG] Kontrola uprawnien uzytkownikow
+2026-05-01 11:37:55 [INFO] Brak nieautoryzowanych zmian
+2026-05-01 11:40:27 [ERROR] Nie mozna zapisac pliku konfiguracyjnego
+2026-05-01 11:43:10 [INFO] Przywrocono poprzednia konfiguracje
+2026-05-01 11:46:48 [DEBUG] Testowanie dostepnosci uslug
+2026-05-01 11:49:05 [WARN] Jedna z uslug odpowiada wolniej niz zwykle
+2026-05-01 11:52:33 [INFO] Wszystkie uslugi dostepne
+2026-05-01 11:55:17 [DEBUG] Generowanie raportu systemowego
+2026-05-01 11:58:42 [INFO] Raport zostal wygenerowany
+2026-05-01 12:00:00 [INFO] Zakonczono cykl monitorowania
